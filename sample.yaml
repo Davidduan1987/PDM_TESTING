@@ -1,0 +1,12 @@
+sample:
+  description: nRF54L DK PDM recording test with PCM data stored in internal flash
+  name: pdm testing
+common:
+  min_ram: 2
+  min_flash: 16
+  tags: audio pdm flash
+  integration_platforms:
+    - nrf54l15dk/nrf54l15/cpuapp
+tests:
+  sample.audio.pdm_testing:
+    tags: audio pdm flash

@@ -1,0 +1,5 @@
+build/
+.west/
+.vscode/
+*.pyc
+__pycache__/
